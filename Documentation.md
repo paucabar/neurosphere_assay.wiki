@@ -1,6 +1,6 @@
 # **Installation**
 
-1. Start [Fiji](https://fiji.sc/) [1-3]
+1. Start [Fiji](https://fiji.sc/) [1]
 2. Start the ImageJ Updater [Help>Update...]
 3. Click on _Manage update sites_
 4. Click on _Add update site_ (see Figure 1)
